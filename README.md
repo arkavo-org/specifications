@@ -87,9 +87,11 @@ Wire format: Direct token stream with logit masking enforcement
 
 **TDF-JSON: Trusted Data Format — JSON Serialization**
 
-TDF-JSON defines a JSON-based serialization for the Trusted Data Format, providing encrypted payloads with policy-bound key access.
+TDF-JSON defines a JSON-based serialization for the Trusted Data Format, providing encrypted payloads with policy-bound key access. From draft-01, new content wraps the payload key with ML-KEM-1024 (`mlkem-wrapped`).
 
-**Latest Draft**: [draft-00](tdf-json/draft-00.md)
+**Latest Draft**: [draft-01](tdf-json/draft-01.md)
+
+**Previous**: [draft-00](tdf-json/draft-00.md)
 
 ---
 
@@ -99,7 +101,9 @@ TDF-JSON defines a JSON-based serialization for the Trusted Data Format, providi
 
 TDF-CBOR defines a compact CBOR-based serialization for the Trusted Data Format, optimized for constrained environments and reduced wire size.
 
-**Latest Draft**: [draft-00](tdf-cbor/draft-00.md)
+**Latest Draft**: [draft-01](tdf-cbor/draft-01.md)
+
+**Previous**: [draft-00](tdf-cbor/draft-00.md)
 
 ---
 
@@ -117,9 +121,9 @@ TDF-CBOR defines a compact CBOR-based serialization for the Trusted Data Format,
 
 Wire format: ZIP (Stored, ZIP64 when >4 GiB), file extension `.gguf.tdf`
 
-**Latest Draft**: [draft-arkavo-gguf-tdf-01](gguf-tdf/draft-arkavo-gguf-tdf-01.md)
+**Latest Draft**: [draft-arkavo-gguf-tdf-02](gguf-tdf/draft-arkavo-gguf-tdf-02.md) (ML-KEM-1024 key wrap)
 
-**Previous**: [draft-arkavo-gguf-tdf-00](gguf-tdf/draft-arkavo-gguf-tdf-00.md)
+**Previous**: [draft-arkavo-gguf-tdf-01](gguf-tdf/draft-arkavo-gguf-tdf-01.md), [draft-arkavo-gguf-tdf-00](gguf-tdf/draft-arkavo-gguf-tdf-00.md)
 
 **JSON Schemas**: [schemas/gguf-tdf/draft-01/](schemas/gguf-tdf/draft-01/) (index schema identical to [draft-00](schemas/gguf-tdf/draft-00/) except `$id`)
 
